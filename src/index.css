@@ -1,0 +1,148 @@
+:root {
+  --surface-a: #f8f9fa;
+  --bg-card: #ffffff;
+  --muted: #6b7280;
+  --text: #111827;
+  --accent: #4f46e5;
+  --radius: 10px;
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--surface-a);
+  padding: 28px;
+  color: #212529;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(15, 23, 42, 0.04);
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 0 0 12px 0;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.text-muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+/* Table Header */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* PrimeReact DataTable */
+.p-datatable {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background: transparent;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  border-bottom: 1px solid rgba(15, 23, 42, 0.04);
+  vertical-align: middle;
+  padding: 12px 10px;
+  color: #111827;
+}
+
+/* Selection Column */
+.p-datatable .p-datatable-tbody > tr > td:first-child,
+.p-datatable .p-datatable-thead > tr > th:first-child {
+  width: 48px;
+  text-align: center;
+}
+
+/* Long Text Wrap */
+.p-datatable .p-datatable-tbody td {
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* Paginator */
+.p-paginator {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.04);
+  margin-top: 14px;
+}
+
+/* Buttons */
+button, .p-button {
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.p-button.p-button-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Overlay panel */
+.p-overlaypanel {
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+/* Responsive */
+@media (max-width: 920px) {
+  body {
+    padding: 16px;
+  }
+  .container {
+    padding: 0 8px;
+  }
+  .table-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+}
+
+/* Focus outline */
+:focus {
+  outline: 3px solid rgba(79, 70, 229, 0.12);
+  outline-offset: 2px;
+}
